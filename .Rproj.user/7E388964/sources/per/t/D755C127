@@ -1,0 +1,26 @@
+{
+    "id": "D755C127",
+    "path": "~/completar/clase_prac.R",
+    "project_path": "clase_prac.R",
+    "type": "r_source",
+    "hash": "1026351575",
+    "contents": "",
+    "dirty": false,
+    "created": 1756239650886.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "184,24",
+        "scrollLine": "182"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1756349394,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1756349394875,
+    "read_only": false,
+    "read_only_alternatives": []
+}
